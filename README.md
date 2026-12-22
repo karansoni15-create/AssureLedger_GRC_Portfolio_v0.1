@@ -2,6 +2,18 @@
 
 [![assurance-tests](https://github.com/karansoni15-create/AssureLedger_GRC_Portfolio_v0.1/actions/workflows/ci.yml/badge.svg)](https://github.com/karansoni15-create/AssureLedger_GRC_Portfolio_v0.1/actions/workflows/ci.yml)
 
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | A Python tool that runs an ISO/IEC 27001:2022 information security risk and audit cycle for a fictional 45-person Australian software company, and produces audit-ready reports. |
+| **Why it matters** | It shows how a technical finding is traced to a business risk, an accountable owner, a control decision and evidence an auditor can check, which is the daily work of a GRC analyst. |
+| **How it works** | One scenario file feeds a risk register and treatment plan, a 93-row Statement of Applicability, evidence integrity and freshness checks, finding-closure rules and an Australian obligations register (Privacy Act, Notifiable Data Breaches). It writes HTML, CSV and JSON reports. |
+| **Run it** | `python -m assureledger --as-of 2026-10-10` (Python 3.11+, no third-party packages) |
+| **Results** | 57 tests pass. The demo assessment flags real gaps on purpose: only 19 of 93 Annex A controls decided, one closed finding reopened for expired evidence, and four obligation gaps. |
+| **Limits** | A portfolio project with fictional data, not a certified ISMS, and the Statement of Applicability is incomplete. See [Honest boundary](#honest-boundary). |
+
+
 **Trace a technical observation to a business risk, an accountable owner, an applicability decision and an auditable conclusion.**
 
 AssureLedger is an ISO/IEC 27001:2022-oriented GRC portfolio project by Karan Soni, developed with AI assistance. It is an offline, tested Python workbench that runs an information security risk and assurance cycle for **HarbourCloud Services**, a fictional 45-person Australian SaaS company. No real organisation's data is used.
