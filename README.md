@@ -70,6 +70,8 @@ tests/             57 unit and end-to-end tests
 ```
 
 ## Read the case study
+Start with the [worked example](docs/worked-example.md): one risk (R02, privileged account misuse) traced through owner, rating, treatment, Statement of Applicability controls, evidence and review decision.
+
 1. [Research and design decisions](docs/RESEARCH.md)
 2. [ISMS scope and responsibilities](docs/ISMS-SCOPE.md)
 3. [Risk methodology and acceptance criteria](docs/RISK-METHODOLOGY.md)
